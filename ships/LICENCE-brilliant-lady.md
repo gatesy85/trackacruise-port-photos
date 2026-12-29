@@ -1,26 +1,24 @@
-# LICENCE — Virgin Voyages Brilliant Lady B (Adert) interim
+# LICENCE — Virgin Voyages Brilliant Lady (official photograph)
 
-**Status:** LIVE interim — Nate GO LIVE 2026-09-20. Pushed to `ships/` dual-host slugs.
+**Status:** Official Virgin Voyages exterior ship photograph. Staged to `ships/` dual-host slugs.
 
-**Note:** Fleet-card 16:9 reframe derivative of Wikimedia Commons source. Share-alike and attribution obligations of the source licence continue to apply.
+**Note:** Official Virgin Voyages photograph, used with written permission from Virgin Voyages PR (media@virginvoyages.com) dated 28 December 2026 for exterior ship photographs. Credit: "Virgin Voyages". Processing: EXIF transpose to upright, convert to RGB, crop, LANCZOS resize when width > 1600px, JPEG quality 85 / optimize / progressive.
 
 ---
 
 ## brilliant-lady.jpg (+ `virgin-voyages--brilliant-lady.jpg`)
 
 - **Ship:** Brilliant Lady (Virgin Voyages)
-- **Pick:** B — Adert "Brillant Lady" (Nate 2026-09-20 via CoS) — soft/distant interim exception
-- **Prefer-A:** NONE (Commons thin; Aztec A vetoed soft telephoto)
-- **Licence:** **CC BY-SA 4.0**
-- **Author / Artist:** Adert
-- **Commons:** [File:Brillant_Lady.jpg](https://commons.wikimedia.org/wiki/File:Brillant_Lady.jpg)
-- **Title:** Brillant Lady.jpg
-- **Crop:** as-is (1747×1008)
+- **Source:** Official Virgin Voyages photograph (`brilliant-lady.JPG`, 4160×2773)
+- **Licence:** Official Virgin Voyages photograph, used with written permission from Virgin Voyages PR (media@virginvoyages.com) dated 28 December 2026 for exterior ship photographs. Credit: "Virgin Voyages".
+- **Author / Artist:** Virgin Voyages
+- **Crop:** (0, 216, 4160, 2556)
+- **Output:** 1600×900
 - **Staged duals:** `brilliant-lady.jpg` + `virgin-voyages--brilliant-lady.jpg`
 
 ## Attribution (site captions if needed)
 
-- Brilliant Lady: Adert / Wikimedia Commons (CC BY-SA 4.0) — File:Brillant_Lady.jpg
+- Brilliant Lady: Virgin Voyages
 
 ## Dual-host GitHub paths
 
